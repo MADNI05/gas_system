@@ -38,3 +38,15 @@ void loop() {
 
   delay(500);
 }
+Terminal 1
+cd ~/gazcap_ws
+source install/setup.bash
+ros2 run gas_system sensor
+Terminal 2
+cd ~/gazcap_ws
+source install/setup.bash
+ros2 run gas_system processing
+Terminal 3
+cd ~/gazcap_ws
+source install/setup.bash
+ros2 run gas_system alarm
